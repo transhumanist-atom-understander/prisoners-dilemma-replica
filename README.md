@@ -19,11 +19,19 @@ The prisoner's dilemma with a replica of yourself was discussed in a paper by Da
 Lewis is known for his theory of counterfactual conditionals, which I won't expound here.
 
 Lewis says defecting is rational, because you are better off than if you had cooperated.
+
 If a LewisBot told me it defected on the other LewisBot, I would say: you made a mistake.
 If you had cooperated, then the other one would have cooperated as well.
+
 And the LewisBot would reply to me, no: the other one defected, and would have done so regardless of what I did.
 
-On LessWrong I expect most readers to agree with me.
+If I had cooperated, I'd have been put away for a longer sentence.
+And as a secondary consideration, my enemy would have been back on the streets.
+
+And even if it had cooperated, by cooperating I'd have been missing an opportunity to stay out of prison.
+And as a secondary consideration, I'd be putting my enemy away for longer.
+
+On LessWrong I expect most readers to agree with me over the LewisBot.
 But David Lewis is the one with a book called "Counterfactuals" that's been cited ten thousand times.
 
 Whoever is right, though, our disagreement is about a counterfactual conditional.
