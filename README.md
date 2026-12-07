@@ -55,5 +55,5 @@ That doesn't change the essence of the problem but deflates the drama.
 I prefer the prisoner's dilemma framing, to avoid the question of how Omega works.
 And I prefer robot prisoners, to avoid the issue of whether a human can be replicated.
 
-My courage to contradict the learn'd philosopher derives from seeing his theory lose money.
+My courage to contradict the learn'd philosopher comes from imagining him lose money in this scenario.
 LewisBot [regrets its rationality](https://www.lesswrong.com/posts/6ddcsdA2c2XpNpE5x/newcomb-s-problem-and-regret-of-rationality).
