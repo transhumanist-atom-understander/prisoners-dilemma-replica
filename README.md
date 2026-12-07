@@ -27,7 +27,7 @@ And the LewisBot would reply to me, no: the other one defected, and would have d
 If I had cooperated, I'd have been put away for a longer sentence.
 That's bad enough, but also, my enemy would have been back on the streets.
 
-And even if it had cooperated (it would say), by cooperating myself I'd have been missing an opportunity to stay out of prison.
+And even if the other one had cooperated (it would say), by cooperating myself I'd have been missing an opportunity to stay out of prison.
 And I don't mind putting my enemy away for longer either.
 
 On LessWrong I expect most readers to agree with me over the LewisBot.
