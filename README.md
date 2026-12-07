@@ -15,7 +15,7 @@ If you had defected, the other would have defected as well.
 That's a counterfactual conditional.
 It's counterfactual because the antecedent is false: the robot did not defect.
 
-The prisoner's dilemma with a replica of yourself was famously analyzed by David Lewis.
+The prisoner's dilemma with a replica of yourself was discussed in a paper by David Lewis.
 Lewis is known for his theory of counterfactual conditionals, which I won't expound here.
 
 Lewis says defecting is rational, because you are better off than if you had cooperated.
