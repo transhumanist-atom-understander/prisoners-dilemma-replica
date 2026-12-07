@@ -26,10 +26,10 @@ If you had cooperated, then the other one would have cooperated as well.
 And the LewisBot would reply to me, no: the other one defected, and would have done so regardless of what I did.
 
 If I had cooperated, I'd have been put away for a longer sentence.
-And as a secondary consideration, my enemy would have been back on the streets.
+That's bad enough, but also, my enemy would have been back on the streets.
 
-And even if it had cooperated, by cooperating I'd have been missing an opportunity to stay out of prison.
-And as a secondary consideration, I'd be putting my enemy away for longer.
+And even if it had cooperated, by cooperating myself I'd have been missing an opportunity to stay out of prison.
+And I don't mind putting my enemy away for longer either.
 
 On LessWrong I expect most readers to agree with me over the LewisBot.
 But David Lewis is the one with a book called "Counterfactuals" that's been cited ten thousand times.
