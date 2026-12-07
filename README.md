@@ -20,8 +20,8 @@ Lewis is known for his theory of counterfactual conditionals, which I won't expo
 
 Lewis says defecting is rational, because you are better off than if you had cooperated.
 If a LewisBot told me it defected on the other LewisBot, I would say: you made a mistake.
-If you had cooperated, then the other LewisBot would have cooperated as well.
-And it would say no: the other one defected, and would have done so regardless of what I did.
+If you had cooperated, then the other one would have cooperated as well.
+And the LewisBot would reply to me, no: the other one defected, and would have done so regardless of what I did.
 
 On LessWrong I expect most readers to agree with me.
 But David Lewis is the one with a book called "Counterfactuals" that's been cited ten thousand times.
