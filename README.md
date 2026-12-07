@@ -50,7 +50,7 @@ The other box is opaque, and contains nothing if the other robot took both boxes
 But if the other robot took only its room's opaque box, then this opaque box contains a million dollars.
 
 You defect by two-boxing, denying your opponent a million dollars to get a mere thousand for yourself.
-You cooperate by one-boxing, taking the opaque box only.
+You cooperate by one-boxing, taking only your opaque box and thus filling the opaque box in the other room.
 
 This is exactly like Newcomb's problem if the other robot has already chosen.
 If one robot is interrogated on a Monday and the other on a Tuesday, then on Tuesday it's Newcomb's problem.
