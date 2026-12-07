@@ -33,7 +33,7 @@ It's somewhat redundant to make this point on LessWrong.
 There's already Anna Salamon's 17-year-old post, [Confusion about Newcomb is confusion about counterfactuals](https://www.lesswrong.com/posts/B7bMmhvaufdtxBtLW/confusion-about-newcomb-is-confusion-about-counterfactuals).
 
 That's about Newcomb's problem, but Lewis's paper was [Prisoners' Dilemma is a Newcomb Problem](https://www.jstor.org/stable/2265034).
-The prisoners are facing jail time whereas Omega is handing out boxes, but Lewis repairs this discrepancy.
+The prisoners are facing jail time whereas Omega is handing out boxes of money, but Lewis repairs this discrepancy.
 
 Consider our robots, again in separate rooms, each with two boxes in front of them.
 That's four boxes total, two per room.
@@ -41,6 +41,9 @@ That's four boxes total, two per room.
 One box is transparent, and contains a thousand dollars.
 The other box is opaque, and contains nothing if the other robot took both boxes.
 But if the other robot took only its room's opaque box, then this opaque box contains a million dollars.
+
+You defect by two-boxing, denying your opponent a million dollars to get a mere thousand for yourself.
+You cooperate by one-boxing, taking the opaque box only.
 
 To me this only seems clearly like Newcomb's problem if one robot picks after the other.
 If one robot is interrogated on a Monday and the other on a Tuesday, then on Tuesday it's Newcomb's problem.
