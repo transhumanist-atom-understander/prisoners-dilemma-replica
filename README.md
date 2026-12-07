@@ -29,9 +29,6 @@ But David Lewis is the one with a book called "Counterfactuals" that's been cite
 Whoever is right, though, our disagreement is about a counterfactual conditional.
 Resolving that disagreement is not like resolving a disagreement about a fact.
 
-I won't offer any solutions here.
-All I'm doing is noting that it's a disagreement about counterfactuals.
-
 It's somewhat redundant to make this point on LessWrong.
 There's already Anna Salamon's 17-year-old post, [Confusion about Newcomb is confusion about counterfactuals](https://www.lesswrong.com/posts/B7bMmhvaufdtxBtLW/confusion-about-newcomb-is-confusion-about-counterfactuals).
 
