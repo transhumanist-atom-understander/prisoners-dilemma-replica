@@ -9,13 +9,13 @@ We could say each is willing to serve an extra month to put the other away for a
 At least then we won't be tempted to imagine them cooperating altruistically.
 
 I think they should cooperate.
-If they both cooperate, I would tell one of them, you did the right thing.
+If they both cooperate, I would tell one of them: you did the right thing.
 If you had defected, the other would have defected as well.
 
 That's a counterfactual conditional.
 It's counterfactual because the antecedent is false: the robot did not defect.
 
-The prisoner's dilemma with a replica of yourself was first published by David Lewis.
+The prisoner's dilemma with a replica of yourself was famously analyzed by David Lewis.
 Lewis is known for his theory of counterfactual conditionals, which I won't expound here.
 
 Lewis says defecting is rational, because you are better off than if you had cooperated.
@@ -49,7 +49,7 @@ To me this only seems clearly like Newcomb's problem if one robot picks after th
 If one robot is interrogated on a Monday and the other on a Tuesday, then on Tuesday it's Newcomb's problem.
 
 On Monday... what exactly happens?
-Perhaps in that interrogation, the robot just writes down their choice?
+Perhaps in that interrogation, the robot just writes down its choice?
 That doesn't change the essence of the problem but deflates the drama.
 
 I prefer the prisoner's dilemma framing, to avoid the question of how Omega works.
