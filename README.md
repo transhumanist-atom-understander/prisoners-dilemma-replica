@@ -52,11 +52,11 @@ But if the other robot took only its room's opaque box, then this opaque box con
 You defect by two-boxing, denying your opponent a million dollars to get a mere thousand for yourself.
 You cooperate by one-boxing, taking the opaque box only.
 
-To me this only seems clearly like Newcomb's problem if one robot picks after the other.
+This is exactly like Newcomb's problem if the other robot has already chosen.
 If one robot is interrogated on a Monday and the other on a Tuesday, then on Tuesday it's Newcomb's problem.
 
 On Monday... what exactly happens?
-Perhaps in that interrogation, the robot just writes down its choice?
+Perhaps in the first interrogation, the robot just writes down its choice?
 That doesn't change the essence of the problem but deflates the drama.
 
 I prefer the prisoner's dilemma framing, to avoid the question of how Omega works.
