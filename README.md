@@ -4,7 +4,7 @@ The prisoners are identical robots, from the same manufacturer.
 Or, at least, they reason identically about prisoner's dilemmas.
 They wouldn't necessarily behave the same out on the streets.
 
-In fact, I like to imagine they're enemies, programmed for loyalty to opposing gangs.
+I like to imagine they're enemies, programmed for loyalty to opposing gangs.
 We could say each is willing to serve an extra month to put the other away for a year, and that wouldn't change the preference order.
 At least then we won't be tempted to imagine them cooperating altruistically.
 
